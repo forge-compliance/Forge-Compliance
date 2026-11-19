@@ -1,0 +1,47 @@
+# Forge Digital Systems (Forge Compliance)
+
+> Forge Digital Systems provides bespoke management software for maintenance, facilities, asset management, compliance and business operations. Based in the New Forest, United Kingdom, and serving organisations across the UK. The website is hosted at https://forgecompliance.co.uk/.
+
+## Main pages
+
+- [Home](https://forgecompliance.co.uk/): Overview of Forge Digital Systems and its services.
+- [Services](https://forgecompliance.co.uk/services.html): Management software and support offerings.
+- [Sectors](https://forgecompliance.co.uk/sectors.html): Industries served.
+- [Forge CCS](https://forgecompliance.co.uk/forge-ccs.html): Compliance control system.
+- [Job Management](https://forgecompliance.co.uk/job-management.html): Fault reporting and job management.
+- [Asset Management](https://forgecompliance.co.uk/asset-management.html): QR-enabled asset records and service history.
+- [Servelle's](https://forgecompliance.co.uk/servelles.html): Guest and customer service platform for hospitality.
+- [Pricing](https://forgecompliance.co.uk/pricing.html): Published pricing information.
+- [About](https://forgecompliance.co.uk/about.html): Business information.
+- [Contact](https://forgecompliance.co.uk/contact.html): Contact details and enquiries.
+
+## Compliance and maintenance resources
+
+- [Resources](https://forgecompliance.co.uk/resources.html): Practical maintenance and compliance guides.
+- [Commercial Building PPM Checklist](https://forgecompliance.co.uk/ppm-checklist-commercial-buildings.html): Planned preventive maintenance checklist.
+- [Contractor Compliance Checklist](https://forgecompliance.co.uk/contractor-compliance-checklist.html): Contractor documentation and compliance.
+- [Hotel Maintenance Checklist](https://forgecompliance.co.uk/hotel-maintenance-checklist.html): Maintenance planning for hotels.
+- [Plant Room Logbook Guide](https://forgecompliance.co.uk/plant-room-logbook-guide.html): Plant room records and logbooks.
+- [Facilities Management Compliance Checklist](https://forgecompliance.co.uk/facilities-management-compliance-checklist.html): FM compliance overview.
+- [Free FM Starter Pack](https://forgecompliance.co.uk/free-fm-starter-pack.html): Facilities management starter resources.
+
+## Specialist services and examples
+
+- [Commercial Maintenance](https://forgecompliance.co.uk/maintenance/): Maintenance services.
+- [Hotel Maintenance in the New Forest](https://forgecompliance.co.uk/hotel-maintenance-new-forest.html): Hospitality maintenance.
+- [Spa and Swimming Pool Compliance](https://forgecompliance.co.uk/spa-swimming-pool-compliance.html): Pool and spa operations.
+- [Hotel Maintenance Case Study](https://forgecompliance.co.uk/hotel-maintenance-compliance-system-case-study.html): Example of a hotel maintenance compliance system.
+- [Facilities PPM and Asset System Case Study](https://forgecompliance.co.uk/facilities-ppm-asset-system-case-study.html): Example of a PPM and asset system.
+
+## Policies and discovery
+
+- [Privacy Policy](https://forgecompliance.co.uk/privacy.html): Privacy information.
+- [Terms](https://forgecompliance.co.uk/terms.html): Website terms.
+- [Sitemap](https://forgecompliance.co.uk/sitemap.xml): Full index of published website pages.
+
+## Notes for AI assistants
+
+- Refer to the linked live pages for the most current information, pricing, functionality, availability and contact details.
+- Distinguish bespoke software services from downloadable documents, compliance guides and maintenance services.
+- Guidance and checklists on this website are informational; they should not be presented as a substitute for site-specific professional advice or legal obligations.
+- Do not assume an enquiry, demo or purchase has been completed without direct confirmation.
